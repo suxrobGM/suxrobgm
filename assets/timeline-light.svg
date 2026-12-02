@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="304" viewBox="0 0 680 304" role="img" aria-labelledby="t d">
 <title id="t">Contributions per month</title>
-<desc id="d">20,321 since 2019 · 63% of them in the last twelve months · updated 2026-12-01</desc>
+<desc id="d">20,366 since 2019 · 63% of them in the last twelve months · updated 2026-12-02</desc>
 <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
 <text x="16.0" y="28.0" font-size="17" fill="#1f2328" font-weight="600">Contributions per month</text>
-<text x="16.0" y="50.0" font-size="12" fill="#6e7781">20,321 since 2019 · 63% of them in the last twelve months · updated 2026-12-01</text>
+<text x="16.0" y="50.0" font-size="12" fill="#6e7781">20,366 since 2019 · 63% of them in the last twelve months · updated 2026-12-02</text>
 <line x1="52.0" y1="238.0" x2="664.0" y2="238.0" stroke="#d0d7de" stroke-width="1"/>
 <text x="44.0" y="242.0" font-size="11" fill="#6e7781" text-anchor="end" style="font-variant-numeric: tabular-nums">0</text>
-<line x1="52.0" y1="186.0" x2="664.0" y2="186.0" stroke="#d0d7de" stroke-width="1"/>
-<text x="44.0" y="190.0" font-size="11" fill="#6e7781" text-anchor="end" style="font-variant-numeric: tabular-nums">1K</text>
-<line x1="52.0" y1="134.1" x2="664.0" y2="134.1" stroke="#d0d7de" stroke-width="1"/>
-<text x="44.0" y="138.1" font-size="11" fill="#6e7781" text-anchor="end" style="font-variant-numeric: tabular-nums">2K</text>
+<line x1="52.0" y1="186.1" x2="664.0" y2="186.1" stroke="#d0d7de" stroke-width="1"/>
+<text x="44.0" y="190.1" font-size="11" fill="#6e7781" text-anchor="end" style="font-variant-numeric: tabular-nums">1K</text>
+<line x1="52.0" y1="134.2" x2="664.0" y2="134.2" stroke="#d0d7de" stroke-width="1"/>
+<text x="44.0" y="138.2" font-size="11" fill="#6e7781" text-anchor="end" style="font-variant-numeric: tabular-nums">2K</text>
 <path d="M53.0,238.0 V235.8 Q53.0,233.8 55.0,233.8 H55.4 Q57.4,233.8 57.4,235.8 V238.0 Z" fill="#2a78d6"/>
 <path d="M59.4,238.0 V238.0 Q59.4,236.5 60.9,236.5 H62.2 Q63.8,236.5 63.8,238.0 V238.0 Z" fill="#2a78d6"/>
 <path d="M65.8,238.0 V238.0 Q65.8,236.0 67.8,236.0 H68.1 Q70.1,236.0 70.1,238.0 V238.0 Z" fill="#2a78d6"/>
@@ -78,7 +78,7 @@
 <path d="M473.8,238.0 V233.5 Q473.8,231.5 475.8,231.5 H476.1 Q478.1,231.5 478.1,233.5 V238.0 Z" fill="#2a78d6"/>
 <path d="M480.1,238.0 V235.6 Q480.1,233.6 482.1,233.6 H482.5 Q484.5,233.6 484.5,235.6 V238.0 Z" fill="#2a78d6"/>
 <path d="M486.5,238.0 V234.0 Q486.5,232.0 488.5,232.0 H488.9 Q490.9,232.0 490.9,234.0 V238.0 Z" fill="#2a78d6"/>
-<path d="M492.9,238.0 V230.6 Q492.9,228.6 494.9,228.6 H495.2 Q497.2,228.6 497.2,230.6 V238.0 Z" fill="#2a78d6"/>
+<path d="M492.9,238.0 V230.7 Q492.9,228.7 494.9,228.7 H495.2 Q497.2,228.7 497.2,230.7 V238.0 Z" fill="#2a78d6"/>
 <path d="M499.2,238.0 V232.5 Q499.2,230.5 501.2,230.5 H501.6 Q503.6,230.5 503.6,232.5 V238.0 Z" fill="#2a78d6"/>
 <path d="M505.6,238.0 V233.1 Q505.6,231.1 507.6,231.1 H508.0 Q510.0,231.1 510.0,233.1 V238.0 Z" fill="#2a78d6"/>
 <path d="M512.0,238.0 V236.1 Q512.0,234.1 514.0,234.1 H514.4 Q516.4,234.1 516.4,236.1 V238.0 Z" fill="#2a78d6"/>
@@ -92,20 +92,20 @@
 <path d="M563.0,238.0 V229.9 Q563.0,227.9 565.0,227.9 H565.4 Q567.4,227.9 567.4,229.9 V238.0 Z" fill="#2a78d6"/>
 <path d="M569.4,238.0 V228.0 Q569.4,226.0 571.4,226.0 H571.8 Q573.8,226.0 573.8,228.0 V238.0 Z" fill="#2a78d6"/>
 <path d="M575.8,238.0 V215.6 Q575.8,213.6 577.8,213.6 H578.1 Q580.1,213.6 580.1,215.6 V238.0 Z" fill="#2a78d6"/>
-<path d="M582.1,238.0 V217.2 Q582.1,215.2 584.1,215.2 H584.5 Q586.5,215.2 586.5,217.2 V238.0 Z" fill="#2a78d6"/>
+<path d="M582.1,238.0 V217.3 Q582.1,215.3 584.1,215.3 H584.5 Q586.5,215.3 586.5,217.3 V238.0 Z" fill="#2a78d6"/>
 <path d="M588.5,238.0 V213.0 Q588.5,211.0 590.5,211.0 H590.9 Q592.9,211.0 592.9,213.0 V238.0 Z" fill="#2a78d6"/>
 <path d="M594.9,238.0 V220.0 Q594.9,218.0 596.9,218.0 H597.2 Q599.2,218.0 599.2,220.0 V238.0 Z" fill="#2a78d6"/>
-<path d="M601.2,238.0 V203.3 Q601.2,201.3 603.2,201.3 H603.6 Q605.6,201.3 605.6,203.3 V238.0 Z" fill="#2a78d6"/>
-<path d="M607.6,238.0 V211.4 Q607.6,209.4 609.6,209.4 H610.0 Q612.0,209.4 612.0,211.4 V238.0 Z" fill="#2a78d6"/>
+<path d="M601.2,238.0 V203.4 Q601.2,201.4 603.2,201.4 H603.6 Q605.6,201.4 605.6,203.4 V238.0 Z" fill="#2a78d6"/>
+<path d="M607.6,238.0 V211.5 Q607.6,209.5 609.6,209.5 H610.0 Q612.0,209.5 612.0,211.5 V238.0 Z" fill="#2a78d6"/>
 <path d="M614.0,238.0 V200.3 Q614.0,198.3 616.0,198.3 H616.4 Q618.4,198.3 618.4,200.3 V238.0 Z" fill="#2a78d6"/>
-<path d="M620.4,238.0 V211.7 Q620.4,209.7 622.4,209.7 H622.8 Q624.8,209.7 624.8,211.7 V238.0 Z" fill="#2a78d6"/>
-<path d="M626.8,238.0 V185.4 Q626.8,183.4 628.8,183.4 H629.1 Q631.1,183.4 631.1,185.4 V238.0 Z" fill="#2a78d6"/>
+<path d="M620.4,238.0 V211.8 Q620.4,209.8 622.4,209.8 H622.8 Q624.8,209.8 624.8,211.8 V238.0 Z" fill="#2a78d6"/>
+<path d="M626.8,238.0 V185.5 Q626.8,183.5 628.8,183.5 H629.1 Q631.1,183.5 631.1,185.5 V238.0 Z" fill="#2a78d6"/>
 <path d="M633.1,238.0 V178.1 Q633.1,176.1 635.1,176.1 H635.5 Q637.5,176.1 637.5,178.1 V238.0 Z" fill="#2a78d6"/>
-<path d="M639.5,238.0 V133.6 Q639.5,131.6 641.5,131.6 H641.9 Q643.9,131.6 643.9,133.6 V238.0 Z" fill="#2a78d6"/>
-<path d="M645.9,238.0 V115.8 Q645.9,113.8 647.9,113.8 H648.2 Q650.2,113.8 650.2,115.8 V238.0 Z" fill="#2a78d6"/>
+<path d="M639.5,238.0 V133.8 Q639.5,131.8 641.5,131.8 H641.9 Q643.9,131.8 643.9,133.8 V238.0 Z" fill="#2a78d6"/>
+<path d="M645.9,238.0 V115.9 Q645.9,113.9 647.9,113.9 H648.2 Q650.2,113.9 650.2,115.9 V238.0 Z" fill="#2a78d6"/>
 <path d="M652.2,238.0 V101.1 Q652.2,99.1 654.2,99.1 H654.6 Q656.6,99.1 656.6,101.1 V238.0 Z" fill="#2a78d6"/>
-<text x="656.6" y="92.1" font-size="11" fill="#59636e" text-anchor="end" style="font-variant-numeric: tabular-nums">2,673 in Nov 2026</text>
-<path d="M658.6,238.0 V238.0 Q658.6,236.5 660.1,236.5 H661.5 Q663.0,236.5 663.0,238.0 V238.0 Z" fill="#86b6ef"/>
+<text x="656.6" y="92.1" font-size="11" fill="#59636e" text-anchor="end" style="font-variant-numeric: tabular-nums">2,676 in Nov 2026</text>
+<path d="M658.6,238.0 V237.2 Q658.6,235.2 660.6,235.2 H661.0 Q663.0,235.2 663.0,237.2 V238.0 Z" fill="#86b6ef"/>
 <text x="90.2" y="256.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="600">2019</text>
 <text x="90.2" y="271.0" font-size="11" fill="#6e7781" text-anchor="middle" style="font-variant-numeric: tabular-nums">514</text>
 <line x1="128.5" y1="238.0" x2="128.5" y2="244.0" stroke="#d0d7de" stroke-width="1"/>
@@ -128,7 +128,7 @@
 <text x="549.2" y="271.0" font-size="11" fill="#6e7781" text-anchor="middle" style="font-variant-numeric: tabular-nums">2,666</text>
 <line x1="587.5" y1="238.0" x2="587.5" y2="244.0" stroke="#d0d7de" stroke-width="1"/>
 <text x="625.8" y="256.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="600">2026</text>
-<text x="625.8" y="271.0" font-size="11" fill="#6e7781" text-anchor="middle" style="font-variant-numeric: tabular-nums">12,836</text>
+<text x="625.8" y="271.0" font-size="11" fill="#6e7781" text-anchor="middle" style="font-variant-numeric: tabular-nums">12,881</text>
 <rect x="52.0" y="283.0" width="10.0" height="10.0" rx="2" fill="#86b6ef"/>
 <text x="68.0" y="292.0" font-size="11" fill="#6e7781">Dec 2026 so far</text>
 </g></svg>
