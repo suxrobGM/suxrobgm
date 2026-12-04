@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="304" viewBox="0 0 680 304" role="img" aria-labelledby="t d">
 <title id="t">Contributions per month</title>
-<desc id="d">20,366 since 2019 · 63% of them in the last twelve months · updated 2026-12-02</desc>
+<desc id="d">20,366 since 2019 · 63% of them in the last twelve months · updated 2026-12-04</desc>
 <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
 <text x="16.0" y="28.0" font-size="17" fill="#1f2328" font-weight="600">Contributions per month</text>
-<text x="16.0" y="50.0" font-size="12" fill="#6e7781">20,366 since 2019 · 63% of them in the last twelve months · updated 2026-12-02</text>
+<text x="16.0" y="50.0" font-size="12" fill="#6e7781">20,366 since 2019 · 63% of them in the last twelve months · updated 2026-12-04</text>
 <line x1="52.0" y1="238.0" x2="664.0" y2="238.0" stroke="#d0d7de" stroke-width="1"/>
 <text x="44.0" y="242.0" font-size="11" fill="#6e7781" text-anchor="end" style="font-variant-numeric: tabular-nums">0</text>
 <line x1="52.0" y1="186.1" x2="664.0" y2="186.1" stroke="#d0d7de" stroke-width="1"/>
@@ -88,7 +88,7 @@
 <path d="M537.5,238.0 V228.2 Q537.5,226.2 539.5,226.2 H539.9 Q541.9,226.2 541.9,228.2 V238.0 Z" fill="#2a78d6"/>
 <path d="M543.9,238.0 V234.4 Q543.9,232.4 545.9,232.4 H546.2 Q548.2,232.4 548.2,234.4 V238.0 Z" fill="#2a78d6"/>
 <path d="M550.2,238.0 V229.5 Q550.2,227.5 552.2,227.5 H552.6 Q554.6,227.5 554.6,229.5 V238.0 Z" fill="#2a78d6"/>
-<path d="M556.6,238.0 V227.4 Q556.6,225.4 558.6,225.4 H559.0 Q561.0,225.4 561.0,227.4 V238.0 Z" fill="#2a78d6"/>
+<path d="M556.6,238.0 V227.5 Q556.6,225.5 558.6,225.5 H559.0 Q561.0,225.5 561.0,227.5 V238.0 Z" fill="#2a78d6"/>
 <path d="M563.0,238.0 V229.9 Q563.0,227.9 565.0,227.9 H565.4 Q567.4,227.9 567.4,229.9 V238.0 Z" fill="#2a78d6"/>
 <path d="M569.4,238.0 V228.0 Q569.4,226.0 571.4,226.0 H571.8 Q573.8,226.0 573.8,228.0 V238.0 Z" fill="#2a78d6"/>
 <path d="M575.8,238.0 V215.6 Q575.8,213.6 577.8,213.6 H578.1 Q580.1,213.6 580.1,215.6 V238.0 Z" fill="#2a78d6"/>
@@ -125,10 +125,10 @@
 <text x="472.8" y="271.0" font-size="11" fill="#6e7781" text-anchor="middle" style="font-variant-numeric: tabular-nums">1,307</text>
 <line x1="511.0" y1="238.0" x2="511.0" y2="244.0" stroke="#d0d7de" stroke-width="1"/>
 <text x="549.2" y="256.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="600">2025</text>
-<text x="549.2" y="271.0" font-size="11" fill="#6e7781" text-anchor="middle" style="font-variant-numeric: tabular-nums">2,666</text>
+<text x="549.2" y="271.0" font-size="11" fill="#6e7781" text-anchor="middle" style="font-variant-numeric: tabular-nums">2,665</text>
 <line x1="587.5" y1="238.0" x2="587.5" y2="244.0" stroke="#d0d7de" stroke-width="1"/>
 <text x="625.8" y="256.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="600">2026</text>
-<text x="625.8" y="271.0" font-size="11" fill="#6e7781" text-anchor="middle" style="font-variant-numeric: tabular-nums">12,881</text>
+<text x="625.8" y="271.0" font-size="11" fill="#6e7781" text-anchor="middle" style="font-variant-numeric: tabular-nums">12,882</text>
 <rect x="52.0" y="283.0" width="10.0" height="10.0" rx="2" fill="#86b6ef"/>
 <text x="68.0" y="292.0" font-size="11" fill="#6e7781">Dec 2026 so far</text>
 </g></svg>
