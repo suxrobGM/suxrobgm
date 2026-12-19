@@ -23,7 +23,7 @@
 <text x="48.0" y="106.0" font-size="13" fill="#8b949e" text-anchor="end" font-weight="600">2019</text>
 <text x="664.0" y="106.0" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric: tabular-nums">19 repos</text>
 <rect x="60.0" y="92.0" width="375.1" height="18.0" rx="0" fill="#3987e5"/>
-<text x="247.5" y="105.0" font-size="10" fill="#ffffff" text-anchor="middle">C# 70%</text>
+<text x="247.6" y="105.0" font-size="10" fill="#ffffff" text-anchor="middle">C# 70%</text>
 <rect x="437.1" y="92.0" width="3.6" height="18.0" rx="0" fill="#d95926"/>
 <rect x="445.0" y="92.0" width="122.3" height="18.0" rx="0" fill="#c98500"/>
 <text x="506.2" y="105.0" font-size="10" fill="#ffffff" text-anchor="middle">JavaScript 23%</text>
